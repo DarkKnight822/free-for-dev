@@ -1763,6 +1763,6 @@ Update Time, five active automations, webhooks.
 HTML Themes and UI Kits to create your applications faster!
 
 **[⬆️ Back to Top](#table-of-contents)**
-Feature B - Line 1
-Feature B - Line 2
-Feature B - Line 3
+Feature A + B - Line 1
+Feature A + B - Line 2
+Feature A + B - Line 3
